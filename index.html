@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mama Laundry | Laundry &amp; Dry Cleaning on Al Maha Street, Muscat</title>
+<meta name="description" content="Mama Laundry: laundry, ironing and dry cleaning on Al Maha Street, Bawshar, Muscat. Rated 4.7 on Google. Order easily on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3b1760;--violet:#7c3aed;--violet2:#a78bfa;--lilac:#f1ebff;--lilac2:#e4d8ff;--pink:#f472b6;--cream:#fffbf7;--ink:#1f1530;--mute:#6b5f80;--line:#e8e0f5;
+--serif:'Fraunces',Georgia,'Times New Roman',serif;--sans:'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif;--ar:'Tajawal','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+html[dir=rtl] body{font-family:var(--ar)}
+html[dir=rtl] .serif,html[dir=rtl] h1,html[dir=rtl] .h2,html[dir=rtl] h3{font-family:var(--ar)!important;letter-spacing:0!important}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.sample{background:var(--plum);color:#e9ddff;text-align:center;font-size:13px;padding:8px 16px}.sample b{color:#fff}
+/* nav */
+nav{position:sticky;top:0;z-index:60;background:rgba(255,251,247,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:18px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:46px;height:46px;flex:0 0 46px}
+.logo b{display:block;font-family:var(--serif);font-size:22px;color:var(--plum);line-height:1.05}
+.logo small{font-size:10.5px;letter-spacing:2.4px;text-transform:uppercase;color:var(--violet);font-weight:700}
+html[dir=rtl] .logo small{letter-spacing:0}
+.links{display:flex;gap:28px;font-size:14.5px;font-weight:600;color:var(--mute)}
+.links a:hover{color:var(--violet)}.links .admlink{color:var(--violet);border:1.5px solid var(--lilac2);padding:6px 14px;border-radius:99px;margin-top:-7px}
+.navr{display:flex;align-items:center;gap:12px}
+.lang{display:flex;background:var(--lilac);border-radius:99px;padding:4px}
+.lang button{border:0;background:transparent;padding:7px 14px;border-radius:99px;font-weight:700;font-size:13px;color:var(--mute)}
+.lang button.on{background:#fff;color:var(--plum);box-shadow:0 4px 12px -6px rgba(59,23,96,.4)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--violet);color:#fff;padding:15px 26px;border-radius:99px;font-weight:800;font-size:15px;border:0;transition:.3s;box-shadow:0 14px 30px -14px rgba(124,58,237,.8)}
+.btn:hover{transform:translateY(-2px);background:#6d28d9}
+.btn svg{width:18px;height:18px}
+.btn.ghost{background:#fff;color:var(--plum);border:1.5px solid var(--line);box-shadow:none}
+.btn.sm{padding:10px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:64px 0 100px;background:radial-gradient(1200px 600px at 85% 0%,#efe6ff 0,transparent 60%),radial-gradient(800px 500px at 0% 100%,#fde8f3 0,transparent 60%)}
+#bubbles{position:absolute;inset:-60px -40px -40px -60px;width:calc(100% + 100px);height:calc(100% + 100px);pointer-events:none;z-index:0}
+.blob,.float{z-index:1}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 16px 8px 8px;font-size:13.5px;font-weight:600;box-shadow:0 10px 24px -18px rgba(59,23,96,.5)}
+.chip i{width:28px;height:28px;border-radius:50%;background:var(--lilac);display:grid;place-items:center;font-style:normal;color:var(--violet);font-weight:800;font-size:12px}
+.stars{color:#f5b301;letter-spacing:1px}
+h1{font-family:var(--serif);font-weight:500;font-size:70px;line-height:1.02;letter-spacing:-2px;color:var(--plum);margin:24px 0 20px}
+h1 em{font-style:italic;color:var(--violet);position:relative}
+h1 em:after{content:'';position:absolute;left:0;right:0;bottom:6px;height:12px;background:var(--lilac2);z-index:-1;border-radius:6px}
+html[dir=rtl] h1{font-size:60px;line-height:1.25}
+.lead{font-size:18.5px;color:var(--mute);max-width:520px}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.perks{display:flex;gap:22px;margin-top:36px;flex-wrap:wrap;font-size:14px;font-weight:600;color:var(--plum)}
+.perks span{display:flex;align-items:center;gap:8px}.perks span:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--violet2)}
+.perks svg{width:20px;height:20px;color:var(--violet)}
+.art{position:relative;height:560px}
+.blob{position:absolute;overflow:hidden;box-shadow:0 40px 70px -40px rgba(59,23,96,.6)}
+.blob img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.loaded .blob img{transform:scale(1)}
+.b1{right:0;top:0;width:80%;height:84%;border-radius:46% 54% 42% 58% / 52% 40% 60% 48%;animation:morph 14s ease-in-out infinite}
+.b2{left:0;bottom:0;width:44%;height:42%;border-radius:50%;border:8px solid var(--cream)}
+@keyframes morph{0%,100%{border-radius:46% 54% 42% 58% / 52% 40% 60% 48%}50%{border-radius:56% 44% 58% 42% / 42% 58% 42% 58%}}
+.float{position:absolute;background:#fff;border-radius:20px;padding:14px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 24px 40px -22px rgba(59,23,96,.55);animation:bob 5s ease-in-out infinite;z-index:3}
+.float .ic{width:42px;height:42px;border-radius:14px;background:var(--lilac);display:grid;place-items:center;color:var(--violet)}
+.float .ic svg{width:22px;height:22px}
+.float b{display:block;font-size:15px;color:var(--plum)}.float span{font-size:12px;color:var(--mute)}
+.f1{left:2%;top:10%}.f2{right:-8px;bottom:10%;animation-delay:-2.5s}
+.f1 .big{font-family:var(--serif);font-size:30px;color:var(--plum);line-height:1}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+/* offers */
+.offers{background:var(--plum);color:#fff;padding:90px 0;position:relative;overflow:hidden}
+.offers:before{content:'';position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.35),transparent 70%);right:-160px;top:-200px}
+.eb{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;color:var(--violet);font-weight:800;margin-bottom:12px}
+html[dir=rtl] .eb{letter-spacing:0}
+.offers .eb{color:var(--violet2)}
+.h2{font-family:var(--serif);font-weight:500;font-size:48px;line-height:1.1;letter-spacing:-1px;color:var(--plum);max-width:720px}
+.h2 em{font-style:italic;color:var(--violet)}
+.offers .h2{color:#fff}.offers .h2 em{color:var(--violet2)}
+.sub{color:var(--mute);font-size:17px;max-width:580px;margin-top:14px}
+.offers .sub{color:#cdbfe8}
+.off-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:46px;position:relative}
+.off{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:28px;position:relative;overflow:hidden;transition:.4s}
+.off:hover{transform:translateY(-6px);background:rgba(255,255,255,.11)}
+.off .tag{display:inline-block;background:var(--pink);color:#fff;font-size:12px;font-weight:800;padding:5px 12px;border-radius:99px;letter-spacing:.5px}
+.off h3{font-family:var(--serif);font-size:26px;font-weight:500;margin:16px 0 8px;line-height:1.2}
+.off p{color:#cdbfe8;font-size:15px}
+.off .until{margin-top:18px;padding-top:16px;border-top:1px dashed rgba(255,255,255,.2);font-size:13px;color:#b9a8dc;display:flex;justify-content:space-between}
+.admin-note{margin-top:26px;display:flex;align-items:center;gap:12px;font-size:14px;color:#d9cdf2}
+.admin-note svg{width:20px;height:20px;color:var(--violet2);flex:0 0 20px}
+/* sections */
+section{padding:110px 0}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
+.s{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px;transition:.4s;position:relative;overflow:hidden}
+.s:after{content:'';position:absolute;width:140px;height:140px;border-radius:50%;background:var(--lilac);right:-50px;top:-50px;transition:.5s;z-index:0}
+.s:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(59,23,96,.45)}
+.s:hover:after{transform:scale(1.6)}
+.s>*{position:relative;z-index:1}
+.s .ic{width:56px;height:56px;border-radius:18px;background:var(--violet);color:#fff;display:grid;place-items:center;margin-bottom:20px}
+.s .ic svg{width:26px;height:26px}
+.s h3{font-family:var(--serif);font-size:23px;font-weight:500;color:var(--plum);margin-bottom:8px}
+.s p{color:var(--mute);font-size:15px;min-height:70px}
+.s .pr{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--mute)}
+.s .pr b{font-size:20px;color:var(--violet);font-weight:800}
+/* order builder */
+.order{background:linear-gradient(180deg,var(--lilac) 0,var(--cream) 100%)}
+.ob{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;margin-top:46px;align-items:start}
+.items{background:#fff;border:1px solid var(--line);border-radius:28px;padding:12px 26px}
+.it{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line);gap:14px}
+.it:last-child{border:0}
+.it .nm{display:flex;align-items:center;gap:14px;font-weight:700;color:var(--plum)}
+.it .nm i{width:40px;height:40px;border-radius:12px;background:var(--lilac);display:grid;place-items:center;font-style:normal;color:var(--violet)}
+.it .nm i svg{width:20px;height:20px}
+.it small{display:block;font-weight:500;color:var(--mute);font-size:12.5px}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:var(--plum);font-weight:800;font-size:18px;line-height:1}
+.qty button:hover{border-color:var(--violet);color:var(--violet)}
+.qty span{min-width:22px;text-align:center;font-weight:800;color:var(--plum)}
+.sum{background:var(--plum);color:#fff;border-radius:28px;padding:30px;position:sticky;top:100px}
+.sum h3{font-family:var(--serif);font-weight:500;font-size:26px}
+.sum .lines{margin:18px 0;min-height:70px;font-size:14.5px;color:#d9cdf2}
+.sum .lines div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.15)}
+.sum label{display:block;font-size:12.5px;color:#b9a8dc;margin:12px 0 6px;font-weight:700;letter-spacing:.4px}
+.sum input,.sum select{width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:12px 14px;color:#fff;font:inherit;font-size:14.5px}
+.sum select option{color:#000}
+.sum .btn{width:100%;justify-content:center;margin-top:20px;background:#25d366;box-shadow:0 14px 30px -14px rgba(37,211,102,.8)}
+.sum .btn:hover{background:#1fb855}
+.sum .hint{font-size:12.5px;color:#b9a8dc;margin-top:12px;text-align:center}
+.psteps{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.psteps span{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 14px 7px 7px;font-size:14px;font-weight:700;color:var(--plum)}
+.psteps b{width:26px;height:26px;border-radius:50%;background:var(--violet);color:#fff;display:grid;place-items:center;font-size:13px}
+.psteps i{font-style:normal}
+.sum .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum input::placeholder{color:#a898c7}
+.locbtn{width:100%;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px;background:transparent;border:1.5px dashed rgba(255,255,255,.35);color:#fff;border-radius:14px;padding:11px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.locbtn svg{width:18px;height:18px}.locbtn.ok{border-style:solid;border-color:#25d366;color:#bbf7d0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:rgba(255,255,255,.08);border-radius:14px;padding:5px}
+.seg button{border:0;background:transparent;color:#d9cdf2;font:inherit;font-size:13.5px;font-weight:700;padding:9px 6px;border-radius:10px;cursor:pointer}
+.seg button.on{background:#fff;color:var(--plum)}
+.perr{color:#fecaca;font-size:13px;font-weight:700;margin-top:12px;min-height:0}
+.sum .bad{border-color:#f87171}
+/* how */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px;counter-reset:s}
+.st{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px;position:relative}
+.st .n{font-family:var(--serif);font-size:54px;line-height:1;color:var(--lilac2);font-weight:700}
+.st h4{font-size:19px;color:var(--plum);margin:10px 0 6px}
+.st p{color:var(--mute);font-size:15px}
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.ph{position:relative;height:520px}
+.ph .p1{position:absolute;inset:0 18% 14% 0;border-radius:32px;overflow:hidden}
+.ph .p2{position:absolute;right:0;bottom:0;width:48%;height:46%;border-radius:32px;overflow:hidden;border:8px solid var(--cream)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .q{position:absolute;left:24px;bottom:20%;background:var(--violet);color:#fff;border-radius:20px;padding:16px 20px;max-width:250px;font-family:var(--serif);font-style:italic;font-size:16px;z-index:2;box-shadow:0 20px 40px -20px rgba(124,58,237,.8)}
+html[dir=rtl] .ph .q{left:auto;right:24px;font-family:var(--ar);font-style:normal}
+.ticks{display:grid;gap:14px;margin-top:28px}
+.ticks div{display:flex;gap:14px;font-size:16px;align-items:flex-start}
+.ticks svg{width:24px;height:24px;color:var(--violet);flex:0 0 24px}
+.stats{display:flex;gap:40px;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.stats b{display:block;font-family:var(--serif);font-size:46px;font-weight:500;color:var(--plum);line-height:1}
+.stats span{font-size:13px;color:var(--mute)}
+/* gallery */
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:230px 230px;gap:16px;margin-top:46px}
+.g{border-radius:26px;overflow:hidden}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.g:hover img{transform:scale(1.06)}
+.g:first-child{grid-row:span 2}
+/* admin preview */
+.adm{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.adm-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.mock{background:#1d1330;border-radius:24px;padding:18px;box-shadow:0 40px 80px -40px rgba(29,19,48,.8)}
+.mock .bar{display:flex;gap:6px;margin-bottom:14px}.mock .bar i{width:10px;height:10px;border-radius:50%;background:#3d2e5a}
+.mock .bar i:first-child{background:#f87171}.mock .bar i:nth-child(2){background:#fbbf24}.mock .bar i:nth-child(3){background:#34d399}
+.mock .pane{background:#fff;border-radius:14px;padding:20px;display:grid;grid-template-columns:150px 1fr;gap:18px}
+.mock .side div{padding:9px 12px;border-radius:10px;font-size:13px;color:var(--mute);font-weight:600}
+.mock .side div.on{background:var(--lilac);color:var(--violet)}
+.mock .row{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;font-size:13.5px}
+.mock .row b{color:var(--plum)}
+.mock .tog{width:38px;height:22px;border-radius:99px;background:var(--violet);position:relative}
+.mock .tog:after{content:'';position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+.mock .tog.dis{background:#ddd}.mock .tog.dis:after{right:auto;left:3px}
+.mock .add{border:1.5px dashed var(--violet2);color:var(--violet);border-radius:12px;padding:11px;text-align:center;font-size:13px;font-weight:700}
+/* reviews */
+.rv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.rc .bar{height:11px;border-radius:6px;background:var(--lilac);margin:10px 0}.rc .bar.b2{width:72%}.rc .bar.b3{width:48%}
+.rc small{color:var(--mute);font-size:13px}
+.bigr{display:flex;align-items:center;gap:20px;margin-top:20px}
+.bigr b{font-family:var(--serif);font-size:84px;font-weight:500;color:var(--plum);line-height:1}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;margin-top:46px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:40px}
+.vr{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.vr:last-of-type{border:0}
+.vr svg{width:22px;height:22px;color:var(--violet);flex:0 0 22px;margin-top:2px}
+.vr b{display:block;font-size:12.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
+html[dir=rtl] .vr b{letter-spacing:0}
+.map{border-radius:28px;overflow:hidden;min-height:440px;position:relative;background:#eee8f7}
+.map iframe{width:100%;height:100%;min-height:440px;border:0;filter:saturate(.7) hue-rotate(-10deg)}
+.mapbg{position:absolute;inset:0;opacity:0}.pdf .mapbg{opacity:1}.pdf .map iframe{display:none}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-150%);background:var(--violet);color:#fff;padding:10px 16px;border-radius:14px;font-weight:800;font-size:14px;white-space:nowrap;display:none}
+.pdf .pin{display:block}
+.band{text-align:center;padding:110px 0;background:radial-gradient(700px 400px at 50% 100%,#efe6ff,transparent 70%)}
+.band .h2{margin:0 auto;font-size:54px}
+.band .cta{justify-content:center}
+footer{background:var(--plum);color:#cdbfe8;padding:50px 0 30px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .logo b{color:#fff}footer .logo small{color:var(--violet2)}
+.credit{text-align:center;margin-top:30px;font-size:12.5px;color:#9f8cc4}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+html[dir=rtl] .fab{right:auto;left:22px}
+.fab svg{width:30px;height:30px;color:#fff}
+.pdf .fab{display:none}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.pdf .rv{opacity:1;transform:none;transition:none}
+.burger{display:none;width:42px;height:42px;border:1.5px solid var(--line);background:#fff;border-radius:12px;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.burger span,.burger span:before,.burger span:after{display:block;width:18px;height:2px;background:var(--plum);border-radius:2px;position:relative;transition:.25s}
+.burger span:before,.burger span:after{content:'';position:absolute;left:0}.burger span:before{top:-6px}.burger span:after{top:6px}
+nav.open .burger span{background:transparent}nav.open .burger span:before{top:0;transform:rotate(45deg)}nav.open .burger span:after{top:0;transform:rotate(-45deg)}
+@media(max-width:960px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fffbf7;border-bottom:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(59,23,96,.35);padding:8px 22px 20px}
+ nav.open .links{display:flex}
+ .links a{padding:15px 4px;border-bottom:1px solid var(--line);font-size:16px;color:var(--plum)}
+ .links .admlink{margin:14px 0 0;text-align:center;border:1.5px solid var(--violet2);padding:13px;font-weight:800}
+ .burger{display:flex}
+ .hero .wrap,.why,.visit,.ob,.adm-grid{grid-template-columns:1fr}
+ h1{font-size:46px}html[dir=rtl] h1{font-size:42px}.h2,.band .h2{font-size:34px}
+ .art{height:400px}.ph{height:400px}
+ .off-grid,.svc-grid,.steps,.rv-grid{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.g:first-child{grid-column:span 2;grid-row:span 1}
+ section,.offers{padding:76px 0}
+ .sum{position:static}.mock .pane{grid-template-columns:1fr}.mock .side{display:none}
+ .f2{right:0}.stats{gap:24px}
+ nav .btn{display:none}
+}
+@media(max-width:480px){.wrap{padding:0 18px}h1{font-size:40px}.lang button{padding:6px 10px}.logo b{font-size:19px}.logo small{display:none}}
+</style>
+</head>
+<body>
+<div class="sample" data-ar="موقع تجريبي من تصميم <b>محمد أنصار</b> لـ Mama Laundry. الصور والأسعار للعرض فقط.">Sample website made by <b>Muhammed Ansar</b> for Mama Laundry. Photos and prices are placeholders.</div>
+
+<nav><div class="wrap">
+ <a href="#" class="logo">
+  <svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs><path d="M24 43C12 34 5 27 5 18.5 5 12 10 7 16.2 7c3.4 0 6 1.6 7.8 4 1.8-2.4 4.4-4 7.8-4C38 7 43 12 43 18.5 43 27 36 34 24 43z" fill="url(#lg)"/><circle cx="17" cy="21" r="2.2" fill="#fff"/><circle cx="31" cy="21" r="2.2" fill="#fff"/><path d="M18.5 28c3.2 3 7.8 3 11 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="37" cy="9" r="3.4" fill="#f9a8d4"/><circle cx="42" cy="14" r="2" fill="#fbcfe8"/></svg>
+  <span><b>Mama Laundry</b><small data-ar="مغسلة ماما · مسقط">Laundry · Muscat</small></span>
+ </a>
+ <div class="links"><a href="#offers" data-ar="العروض">Offers</a><a href="#services" data-ar="الخدمات">Services</a><a href="#order" data-ar="احجز الاستلام">Pickup</a><a href="#why" data-ar="لماذا نحن">Why us</a><a href="#visit" data-ar="موقعنا">Visit</a><a href="admin.html" class="admlink" data-ar="لوحة التحكم">Admin</a></div>
+ <div class="navr">
+  <div class="lang"><button class="on" data-l="en">EN</button><button data-l="ar">عربي</button></div>
+  <a class="btn sm" href="https://wa.me/96890609498" data-wa="1" data-ar="اطلب عبر واتساب">Order on WhatsApp</a>
+  <button class="burger" aria-label="Menu" onclick="this.closest('nav').classList.toggle('open')"><span></span></button>
+ </div>
+</div></nav>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="chip rv" style="padding-left:16px"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span data-ar="4.7 على جوجل · شارع المها">4.7 on Google · Al Maha Street</span></div>
+   <h1 class="rv d1" data-ar="ملابسكم تُغسل <em>بعناية الأم</em>.">Washed with <em>a mother's care.</em></h1>
+   <p class="lead rv d2" data-ar="غسيل وكي وتنظيف جاف في شارع المها، بوشر. كل قطعة نعاملها كأنها لعائلتنا، والطلب سهل عبر واتساب.">Laundry, ironing and dry cleaning on Al Maha Street, Bawshar. Every shirt, abaya and blanket is handled as if it belonged to our own family, and ordering takes one WhatsApp message.</p>
+   <div class="cta rv d3">
+    <a class="btn" href="#order"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span data-ar="احجز الاستلام">Book a pickup</span></a>
+    <a class="btn ghost" href="#offers" data-ar="عروض هذا الأسبوع">This week's offers</a>
+   </div>
+   <div class="perks rv d3">
+    <span><b data-ar="نفتح 8 صباحاً">Opens 8 AM</b></span>
+    <span><b data-ar="عناية بالعبايات والدشاديش">Abaya &amp; dishdasha care</b></span>
+    <span><b data-ar="استلام من الباب">Doorstep pickup</b></span>
+   </div>
+  </div>
+  <div class="art">
+   <canvas id="bubbles"></canvas>
+   <div class="blob b1"><img id="phHero" src="images/hero.jpg" alt="Freshly folded clothes"></div>
+   <div class="blob b2"><img id="phHeroSmall" src="images/purple.jpg" alt="Clean laundry stack"></div>
+   <div class="float f1"><div><div class="big">4.7</div><span class="stars" style="font-size:12px">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div><span data-ar="تقييم جوجل<br>من عملائنا">Google rating<br>from our customers</span></div>
+   <div class="float f2"><div><b data-ar="اطلب عبر واتساب">Order on WhatsApp</b><span data-ar="رسالة واحدة وخلاص">One message, done</span></div></div>
+  </div>
+ </div>
+</header>
+
+<section class="offers" id="offers"><div class="wrap">
+ <div class="eb rv" data-ar="عروض هذا الأسبوع">This week's offers</div>
+ <h2 class="h2 rv d1" data-ar="عروض خاصة <em>لعملاء ماما</em>.">Special offers for <em>Mama's customers</em>.</h2>
+ <p class="sub rv d2" data-ar="عروض تجريبية للعرض فقط. يمكنكم تغييرها أو إضافتها أو حذفها في أي وقت.">Sample offers for the demo. Change, add or remove them any time.</p>
+ <div class="off-grid" id="offerGrid"></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <div class="eb rv" data-ar="خدماتنا">Our services</div>
+ <h2 class="h2 rv d1" data-ar="كل ما تحتاجه ملابسكم، <em>في مكان واحد</em>.">Everything your clothes need, <em>in one place</em>.</h2>
+ <p class="sub rv d2" data-ar="الأسعار تجريبية، وتُعدّل حسب قائمة أسعاركم.">Prices are placeholders and will match your real price list.</p>
+ <div class="svc-grid" id="svcGrid"></div>
+</div></section>
+
+<section class="order" id="order"><div class="wrap">
+ <div class="eb rv" data-ar="احجز الاستلام">Book a pickup</div>
+ <h2 class="h2 rv d1" data-ar="اختاروا قطعكم، <em>ونحن نأتي لاستلامها</em>.">Pick your items, <em>we come and collect</em>.</h2>
+ <p class="sub rv d2" data-ar="أخبرونا بما لديكم وأين أنتم. نستلم من باب بيتكم ونعيدها نظيفة ومكوية.">Tell us what you have and where you are. We pick up from your door and bring it back fresh.</p>
+ <div class="psteps rv d2"><span><b>1</b><i data-ar="اختاروا القطع">Choose items</i></span><span><b>2</b><i data-ar="أضيفوا العنوان والوقت">Add address & time</i></span><span><b>3</b><i data-ar="نستلم من بابكم">We collect from your door</i></span></div>
+ <div class="ob">
+  <div class="items rv" id="items"></div>
+  <div class="sum rv d1" id="pform">
+   <h3 data-ar="طلب الاستلام">Pickup request</h3>
+   <div class="lines" id="lines"></div>
+   <div class="g2"><div><label for="oname" data-ar="الاسم">Your name</label><input id="oname" data-ph-ar="اسمك" placeholder="Your name" autocomplete="name"></div>
+   <div><label for="ophone" data-ar="رقم الهاتف">Phone</label><input id="ophone" type="tel" inputmode="tel" placeholder="9X XX XXXX" autocomplete="tel"></div></div>
+   <label for="oarea" data-ar="المنطقة">Area</label><select id="oarea"></select>
+   <label for="oaddr" data-ar="العنوان">Address</label><input id="oaddr" data-ph-ar="رقم المبنى / الشقة / الشارع أو علامة مميزة" placeholder="Building / flat / way no. or landmark" autocomplete="street-address">
+   <button type="button" class="locbtn" id="oloc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span data-ar="أرسل موقعي على الخريطة">Share my map location</span></button>
+   <label for="odate" data-ar="يوم الاستلام">Pickup day</label><select id="odate"></select>
+   <label for="otime" data-ar="الوقت">Pickup time</label><select id="otime"></select>
+   <div id="retWrap"><label data-ar="التسليم">Return</label>
+   <div class="seg" id="oret"><button type="button" class="on" data-v="del" data-ar="توصيل إلى بابي">Deliver back to me</button><button type="button" data-v="shop" data-ar="أستلمها من المحل">I'll collect from shop</button></div></div>
+   <label for="onote" data-ar="ملاحظات (اختياري)">Notes (optional)</label><input id="onote" data-ph-ar="مثلاً: بقعة على الفستان، بدون نشا" placeholder="e.g. stain on dress, no starch">
+   <div class="perr" id="perr"></div>
+   <a class="btn" id="send" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span data-ar="أرسل طلب الاستلام عبر واتساب">Send pickup request on WhatsApp</span></a>
+   <div class="hint" id="pnote"></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="why"><div class="wrap why">
+ <div class="ph rv"><div class="p1"><img id="phWhy1" src="images/stack.jpg" alt="Neatly folded clothes"></div><div class="p2"><img id="phWhy2" src="images/machines.jpg" alt="Laundry machines"></div><div class="q" data-ar="«نعامل ملابسكم كأنها ملابس عائلتنا.»">"We treat your clothes like our own family's."</div></div>
+ <div>
+  <div class="eb rv" data-ar="لماذا ماما لاندري">Why Mama Laundry</div>
+  <h2 class="h2 rv d1" data-ar="عناية حقيقية <em>في كل قطعة</em>.">Real care <em>in every fold</em>.</h2>
+  <p class="sub rv d2" data-ar="عملاؤنا في بوشر يقيّموننا 4.7 على جوجل. هذا ما يجعلهم يعودون إلينا.">Our customers around Bawshar rate us 4.7 on Google. Here's what keeps them coming back.</p>
+  <div class="ticks rv d2">
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg><span data-ar="عناية خاصة بالعبايات والدشاديش والأقمشة الحساسة">Extra care for abayas, dishdashas and delicate fabrics</span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg><span data-ar="أسعار واضحة قبل البدء">Clear prices before we start</span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg><span data-ar="ملابس مطوية بعناية ومغلّفة بنظافة">Neatly folded and cleanly packed, every time</span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg><span data-ar="طلب سهل وسريع عبر واتساب">Quick, easy ordering on WhatsApp</span></div>
+  </div>
+  <div class="stats rv d3">
+   <div><b data-n="4.7">0</b><span data-ar="تقييم جوجل">Google rating</span></div>
+   <div><b data-n="13">0</b><span data-ar="تقييمات العملاء">customer reviews</span></div>
+   <div><b>8 AM</b><span data-ar="نفتح يومياً">we open</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="eb rv" data-ar="من محلنا">From our shop</div>
+ <h2 class="h2 rv d1" data-ar="نظيفة، ناعمة، <em>وجاهزة</em>.">Fresh, soft and <em>ready to wear</em>.</h2>
+ <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+ <div class="eb rv" data-ar="آراء العملاء">Customer reviews</div>
+ <h2 class="h2 rv d1" data-ar="عملاؤنا <em>يحبوننا</em>.">Loved by <em>our customers</em>.</h2>
+ <div class="bigr rv d2"><b>4.7</b><div><div class="stars" style="font-size:22px">&#9733;&#9733;&#9733;&#9733;&#9733;</div><span style="color:var(--mute)" data-ar="على جوجل">on Google</span></div></div>
+ <div class="rv-grid">
+  <div class="rc rv"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><div class="bar"></div><div class="bar b2"></div><div class="bar b3"></div><small data-ar="تظهر هنا آخر تقييماتكم على جوجل">Your latest Google review shows here</small></div>
+  <div class="rc rv d1"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><div class="bar"></div><div class="bar b2"></div><div class="bar b3"></div><small data-ar="تُسحب مباشرة من حسابكم على جوجل">Pulled live from your Google profile</small></div>
+  <div class="rc rv d2"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><div class="bar"></div><div class="bar b2"></div><div class="bar b3"></div><small data-ar="تتحدث تلقائياً">Updates automatically</small></div>
+ </div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap">
+ <div class="eb rv" data-ar="زورونا">Visit us</div>
+ <h2 class="h2 rv d1" data-ar="تجدوننا في <em>شارع المها</em>.">Find us on <em>Al Maha Street</em>.</h2>
+ <div class="visit">
+  <div class="vcard rv">
+   <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b data-ar="العنوان">Address</b><span id="bAddr" data-ar="شارع المها، بوشر، مسقط">Al Maha Street, Bawshar, Muscat</span></div></div>
+   <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b data-ar="الهاتف وواتساب">Phone &amp; WhatsApp</b><span dir="ltr" class="b-phone">+968 9060 9498</span></div></div>
+   <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b data-ar="ساعات العمل">Opening hours</b><span id="bHours" data-ar="نفتح 8 صباحاً. تُضاف الساعات الكاملة لاحقاً.">Opens 8 AM. Full hours to be added.</span></div></div>
+   <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><div><b data-ar="إنستغرام">Instagram</b><span class="b-ig">@mama.laundry.om</span></div></div>
+   <div class="cta" style="margin-top:20px"><a class="btn" href="https://wa.me/96890609498" data-wa="1" data-ar="راسلونا">Message us</a><a class="btn ghost" href="https://maps.google.com/?q=Mama+Laundry+Al+Maha+St+Muscat" target="_blank" rel="noopener" data-ar="الاتجاهات">Directions</a></div>
+  </div>
+  <div class="map rv d1">
+   <div class="mapbg"><svg viewBox="0 0 560 560" preserveAspectRatio="xMidYMid slice" width="100%" height="100%"><rect width="560" height="560" fill="#efe9f8"/><path d="M0 0H220Q150 130 0 170Z" fill="#dfe8d4"/><path d="M560 380Q430 420 400 560H560Z" fill="#dfe8d4"/><g stroke="#fff" stroke-linecap="round" fill="none"><path d="M-20 300L600 230" stroke-width="22"/><path d="M250 -20Q300 260 210 600" stroke-width="15"/><path d="M-20 120L600 170" stroke-width="9"/><path d="M90 600L500 -20" stroke-width="8"/></g><g fill="#e2d8f2"><rect x="300" y="300" width="44" height="30" rx="4"/><rect x="150" y="190" width="50" height="34" rx="4"/><rect x="380" y="100" width="54" height="36" rx="4"/></g><circle cx="280" cy="280" r="60" fill="#7c3aed" opacity=".14"/><circle cx="280" cy="280" r="10" fill="#7c3aed"/></svg></div>
+   <iframe loading="lazy" src="https://maps.google.com/maps?q=Mama%20Laundry%20Al%20Maha%20St%20Muscat&z=15&output=embed" title="Map"></iframe>
+   <div class="pin">Mama Laundry</div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2 class="h2 rv" data-ar="جاهزون لملابس <em>أنظف وأنعم</em>؟">Ready for <em>fresher, softer</em> clothes?</h2>
+ <p class="sub rv d1" style="margin:16px auto 0" data-ar="أرسلوا لنا رسالة على واتساب ونتولى الباقي.">Send us one WhatsApp message and we'll take care of the rest.</p>
+ <div class="cta rv d2"><a class="btn" href="#order" data-ar="احجز الاستلام">Book a pickup</a></div>
+</div></section>
+
+<footer><div class="wrap">
+ <div class="logo"><svg viewBox="0 0 48 48"><path d="M24 43C12 34 5 27 5 18.5 5 12 10 7 16.2 7c3.4 0 6 1.6 7.8 4 1.8-2.4 4.4-4 7.8-4C38 7 43 12 43 18.5 43 27 36 34 24 43z" fill="#a78bfa"/><circle cx="17" cy="21" r="2.2" fill="#fff"/><circle cx="31" cy="21" r="2.2" fill="#fff"/><path d="M18.5 28c3.2 3 7.8 3 11 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span><b>Mama Laundry</b><small data-ar="مغسلة ماما">مغسلة ماما</small></span></div>
+ <div data-ar="شارع المها، بوشر<br>مسقط، سلطنة عُمان">Al Maha Street, Bawshar<br>Muscat, Oman</div>
+ <div><span dir="ltr" class="b-phone">+968 9060 9498</span><br><span class="b-ig">@mama.laundry.om</span><br><a href="admin.html" style="color:#fff;text-decoration:underline" data-ar="لوحة التحكم">Admin panel</a></div>
+</div><div class="credit" data-ar="تصميم تجريبي من محمد أنصار">Sample design by Muhammed Ansar</div></footer>
+
+<a class="fab" href="https://wa.me/96890609498" data-wa="1" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
+
+<script src="data.js"></script>
+<script>
+const D=mamaLoad();const WA=D.business.whatsapp;
+let LANG='en';
+document.addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.body.classList.add('loaded'),100));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// counters
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=parseFloat(el.dataset.n),dec=el.dataset.n.includes('.');let s=null;const f=ts=>{s=s||ts;const p=Math.min((ts-s)/1500,1),v=t*(1-Math.pow(1-p,3));el.textContent=dec?v.toFixed(1):Math.round(v);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f);co.unobserve(el)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+// language
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+function setLang(l){LANG=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-ar]').forEach(el=>{if(!el.dataset.en)el.dataset.en=el.innerHTML;el.innerHTML=l==='ar'?el.dataset.ar:el.dataset.en});
+ document.querySelectorAll('[data-ph-ar]').forEach(el=>{if(!el.dataset.phEn)el.dataset.phEn=el.placeholder;el.placeholder=l==='ar'?el.dataset.phAr:el.dataset.phEn});
+ document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));fillPickup();renderItems();renderSum()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+// order builder
+const ICON={shirt:'<path d="M8 3l4 3 4-3 4 3-2 5h-2v10H8V11H6L4 6z"/>',abaya:'<path d="M9 3h6l-1 5 5 13H5l5-13z"/>',bed:'<path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 18h18"/>',suit:'<path d="M8 3l4 5 4-5M6 21V8l6 5 6-5v13"/>',bag:'<rect x="4" y="7" width="16" height="13" rx="3"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/>',iron:'<path d="M3 17h18l-2-7H9a6 6 0 0 0-6 6z"/>'};
+const ITEMS_OLD=[{k:'shirt',en:'Shirts & T-shirts',ar:'قمصان وتيشيرتات',sen:'Wash & iron',sar:'غسيل وكي',q:0},{k:'abaya',en:'Abayas & dishdashas',ar:'عبايات ودشاديش',sen:'Gentle care',sar:'عناية لطيفة',q:0},{k:'suit',en:'Suits & dresses',ar:'بدلات وفساتين',sen:'Dry cleaning',sar:'تنظيف جاف',q:0},{k:'bed',en:'Blankets & duvets',ar:'بطانيات ولحف',sen:'Deep clean',sar:'تنظيف عميق',q:0},{k:'iron',en:'Ironing only',ar:'كي فقط',sen:'Per piece',sar:'بالقطعة',q:0},{k:'bag',en:'Wash & fold (bag)',ar:'غسيل وطي (كيس)',sen:'Everyday clothes',sar:'ملابس يومية',q:0}];
+const ITEMS=D.items.map(i=>({k:i.icon,en:i.name_en,ar:i.name_ar,sen:i.note_en,sar:i.note_ar,q:0}));if(ITEMS[0])ITEMS[0].q=4;if(ITEMS[1])ITEMS[1].q=2;if(ITEMS[3])ITEMS[3].q=1;
+function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function renderContent(){const B=D.business;
+ document.getElementById('offerGrid').innerHTML=D.offers.filter(o=>o.active).map((o,k)=>`<div class="off rv in"><span class="tag" data-en="${esc(o.tag_en)}" data-ar="${esc(o.tag_ar)}">${esc(o.tag_en)}</span><h3 data-en="${esc(o.title_en)}" data-ar="${esc(o.title_ar)}">${esc(o.title_en)}</h3><p data-en="${esc(o.desc_en)}" data-ar="${esc(o.desc_ar)}">${esc(o.desc_en)}</p><div class="until"><span data-en="Valid until" data-ar="ساري حتى">Valid until</span><span>${esc(o.until)}</span></div></div>`).join('')||'<p class="sub">No offers right now.</p>';
+ document.getElementById('svcGrid').innerHTML=D.services.map(v=>`<div class="s rv in"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${MAMA_ICONS[v.icon]||MAMA_ICONS.wash}</svg></div><h3 data-en="${esc(v.name_en)}" data-ar="${esc(v.name_ar)}">${esc(v.name_en)}</h3><p data-en="${esc(v.desc_en)}" data-ar="${esc(v.desc_ar)}">${esc(v.desc_en)}</p><div class="pr"><span data-en="From" data-ar="ابتداءً من">From</span><b>${esc(v.price)}</b></div></div>`).join('');
+ document.getElementById('gal').innerHTML=D.photos.gallery.slice(0,5).map(p=>`<div class="g rv in"><img src="${esc(p)}" alt=""></div>`).join('');
+ const set=(id,src)=>{const e=document.getElementById(id);if(e&&src)e.src=src};set('phHero',D.photos.hero);set('phHeroSmall',D.photos.heroSmall);set('phWhy1',D.photos.why1);set('phWhy2',D.photos.why2);
+ document.querySelectorAll('.b-phone').forEach(e=>e.textContent=B.phone);document.querySelectorAll('.b-ig').forEach(e=>e.textContent='@'+B.instagram);
+ const a=document.getElementById('bAddr');a.dataset.en=esc(B.address_en);a.dataset.ar=esc(B.address_ar);const h=document.getElementById('bHours');h.dataset.en=esc(B.hours_en);h.dataset.ar=esc(B.hours_ar);
+ document.querySelectorAll('[data-wa]').forEach(e=>e.href='https://wa.me/'+B.whatsapp);
+ document.querySelectorAll('[data-n="4.7"]').forEach(e=>e.dataset.n=B.rating);document.querySelectorAll('[data-n="13"]').forEach(e=>e.dataset.n=B.reviews);}
+renderContent();
+function renderItems(){document.getElementById('items').innerHTML=ITEMS.map((it,i)=>`<div class="it"><div class="nm"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${ICON[it.k]}</svg></i><div>${LANG==='ar'?it.ar:it.en}<small>${LANG==='ar'?it.sar:it.sen}</small></div></div><div class="qty"><button data-i="${i}" data-d="-1">&minus;</button><span>${it.q}</span><button data-i="${i}" data-d="1">+</button></div></div>`).join('');
+ document.querySelectorAll('.qty button').forEach(b=>b.onclick=()=>{const it=ITEMS[b.dataset.i];it.q=Math.max(0,it.q+ +b.dataset.d);renderItems();renderSum()})}
+let LOC='',RET='del';
+const P=D.pickup||MAMA_DEFAULT.pickup;
+const T=(en,ar)=>LANG==='ar'?ar:en;
+function fillPickup(){const ar=document.getElementById('oarea'),dt=document.getElementById('odate'),tm=document.getElementById('otime');
+ const av=ar.selectedIndex,dv=dt.selectedIndex,tv=tm.selectedIndex;
+ ar.innerHTML=`<option value="">${T('Select your area','اختاروا منطقتكم')}</option>`+P.areas.map(x=>`<option>${esc(T(x.en,x.ar))}</option>`).join('')+`<option>${T('Other area','منطقة أخرى')}</option>`;
+ const days=[];for(let k=0;k<7;k++){const d=new Date();d.setDate(d.getDate()+k);const lbl=d.toLocaleDateString(LANG==='ar'?'ar-OM':'en-GB',{weekday:'short',day:'numeric',month:'short'});days.push(k===0?T('Today','اليوم')+' · '+lbl:k===1?T('Tomorrow','غداً')+' · '+lbl:lbl)}
+ dt.innerHTML=days.map(x=>`<option>${x}</option>`).join('');
+ tm.innerHTML=P.slots.map(x=>`<option>${esc(T(x.en,x.ar))}</option>`).join('');
+ if(av>0)ar.selectedIndex=av;if(dv>=0)dt.selectedIndex=dv;else dt.selectedIndex=1;if(tv>=0)tm.selectedIndex=tv;
+ document.getElementById('retWrap').style.display=P.delivery?'':'none';
+ document.getElementById('pnote').textContent=T(P.note_en,P.note_ar);
+ const lb=document.querySelector('#oloc span');lb.textContent=LOC?T('Location added ✓','تمت إضافة الموقع ✓'):T('Share my map location','أرسل موقعي على الخريطة')}
+function val(id){return(document.getElementById(id).value||'').trim()}
+function renderSum(){const sel=ITEMS.filter(i=>i.q>0);const L=document.getElementById('lines');
+ L.innerHTML=sel.length?sel.map(i=>`<div><span>${LANG==='ar'?i.ar:i.en}</span><b>× ${i.q}</b></div>`).join(''):`<div><span>${T('No items yet','لم تختاروا أي قطعة بعد')}</span></div>`;
+ const opt=id=>{const e=document.getElementById(id);return e.selectedIndex>=0?e.options[e.selectedIndex].text:''};
+ const area=val('oarea')?opt('oarea'):'';
+ const lines=[T('Hi Mama Laundry, I would like to book a pickup.','مرحباً ماما لاندري، أود حجز استلام.'),'',T('Items:','القطع:')].concat(sel.map(i=>`- ${LANG==='ar'?i.ar:i.en} × ${i.q}`),['',
+  T('Name: ','الاسم: ')+val('oname'),T('Phone: ','الهاتف: ')+val('ophone'),T('Area: ','المنطقة: ')+area,T('Address: ','العنوان: ')+val('oaddr')]);
+ if(LOC)lines.push(T('Location: ','الموقع: ')+LOC);
+ lines.push(T('Pickup: ','الاستلام: ')+opt('odate')+', '+opt('otime'));
+ if(P.delivery)lines.push(T('Return: ','التسليم: ')+(RET==='del'?T('Deliver back to me','توصيل إلى بابي'):T("I'll collect from the shop",'أستلمها من المحل')));
+ if(val('onote'))lines.push(T('Notes: ','ملاحظات: ')+val('onote'));
+ document.getElementById('send').href='https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n'))}
+document.getElementById('send').addEventListener('click',e=>{const miss=[];document.querySelectorAll('#pform .bad').forEach(x=>x.classList.remove('bad'));
+ if(!ITEMS.some(i=>i.q>0))miss.push(T('at least one item','قطعة واحدة على الأقل'));
+ [['oname',T('your name','الاسم')],['ophone',T('phone','الهاتف')],['oarea',T('area','المنطقة')],['oaddr',T('address','العنوان')]].forEach(([id,l])=>{if(!val(id)){miss.push(l);document.getElementById(id).classList.add('bad')}});
+ const pe=document.getElementById('perr');if(miss.length){e.preventDefault();pe.textContent=T('Please add: ','يرجى إضافة: ')+miss.join(', ');}else pe.textContent=''});
+document.getElementById('oloc').onclick=function(){const b=this,lb=b.querySelector('span');
+ if(!navigator.geolocation){lb.textContent=T('Location not available, please type the address','الموقع غير متاح، اكتبوا العنوان');return}
+ lb.textContent=T('Getting location…','جارٍ تحديد الموقع…');
+ navigator.geolocation.getCurrentPosition(p=>{LOC='https://maps.google.com/?q='+p.coords.latitude.toFixed(6)+','+p.coords.longitude.toFixed(6);b.classList.add('ok');lb.textContent=T('Location added ✓','تمت إضافة الموقع ✓');renderSum()},
+  ()=>{lb.textContent=T('Could not get location, please type the address','تعذر تحديد الموقع، اكتبوا العنوان')},{enableHighAccuracy:true,timeout:10000})};
+document.querySelectorAll('#oret button').forEach(b=>b.onclick=()=>{RET=b.dataset.v;document.querySelectorAll('#oret button').forEach(x=>x.classList.toggle('on',x===b));renderSum()});
+['oname','ophone','oaddr','onote'].forEach(id=>document.getElementById(id).addEventListener('input',function(){this.classList.remove('bad');if(!document.querySelector('#pform .bad'))document.getElementById('perr').textContent='';renderSum()}));
+['oarea','odate','otime'].forEach(id=>document.getElementById(id).addEventListener('change',function(){this.classList.remove('bad');if(!document.querySelector('#pform .bad'))document.getElementById('perr').textContent='';renderSum()}));
+setLang('en');renderItems();renderSum();
+// bubbles
+const cv=document.getElementById('bubbles'),cx=cv.getContext('2d');let W,H,B=[];
+function rs(){W=cv.width=cv.offsetWidth*devicePixelRatio;H=cv.height=cv.offsetHeight*devicePixelRatio;B=Array.from({length:26},()=>({x:Math.random()*W,y:Math.random()*H,r:(6+Math.random()*26)*devicePixelRatio,s:(.2+Math.random()*.6)*devicePixelRatio,w:Math.random()*6.28}))}
+rs();addEventListener('resize',rs);
+(function loop(){cx.clearRect(0,0,W,H);B.forEach(b=>{b.y-=b.s;b.w+=.01;const x=b.x+Math.sin(b.w)*12*devicePixelRatio;if(b.y<-b.r){b.y=H+b.r;b.x=Math.random()*W}
+ const g=cx.createRadialGradient(x-b.r*.35,b.y-b.r*.35,b.r*.1,x,b.y,b.r);g.addColorStop(0,'rgba(255,255,255,.9)');g.addColorStop(.6,'rgba(196,181,253,.18)');g.addColorStop(1,'rgba(167,139,250,.35)');
+ cx.beginPath();cx.arc(x,b.y,b.r,0,7);cx.fillStyle=g;cx.fill();cx.strokeStyle='rgba(167,139,250,.35)';cx.lineWidth=1*devicePixelRatio;cx.stroke()});requestAnimationFrame(loop)})();
+</script>
+</body>
+</html>

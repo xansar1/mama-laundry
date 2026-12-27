@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Mama Laundry</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3b1760;--violet:#7c3aed;--violet2:#a78bfa;--lilac:#f1ebff;--lilac2:#e4d8ff;--bg:#f7f5fb;--ink:#1f1530;--mute:#6b5f80;--line:#e8e0f5;--green:#16a34a;--red:#dc2626;
+--sans:'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif;--ar:'Tajawal','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:14.5px;line-height:1.5}
+button,input,select,textarea{font:inherit}
+a{color:inherit;text-decoration:none}
+.demo{background:var(--plum);color:#e9ddff;text-align:center;font-size:12.5px;padding:7px 12px}
+/* login */
+#login{min-height:calc(100vh - 34px);display:grid;place-items:center;padding:20px;background:radial-gradient(800px 500px at 80% 0,#efe6ff,transparent 60%),radial-gradient(600px 400px at 0 100%,#fde8f3,transparent 60%)}
+.lbox{background:#fff;border:1px solid var(--line);border-radius:26px;padding:40px;width:100%;max-width:400px;box-shadow:0 30px 60px -30px rgba(59,23,96,.35);text-align:center}
+.lbox svg{width:58px;height:58px;margin:0 auto 14px;display:block}
+.lbox h1{font-size:22px;color:var(--plum)}
+.lbox p{color:var(--mute);font-size:13.5px;margin:6px 0 22px}
+.lbox input{width:100%;text-align:center;letter-spacing:8px;font-size:22px;font-weight:700;border:1.5px solid var(--line);border-radius:14px;padding:12px;outline:0}
+.lbox input:focus{border-color:var(--violet)}
+.lbox .err{color:var(--red);font-size:13px;min-height:20px;margin-top:8px}
+/* app */
+#app{display:none;min-height:calc(100vh - 34px)}
+.side{position:fixed;top:34px;left:0;bottom:0;width:240px;background:#fff;border-right:1px solid var(--line);padding:20px 14px;display:flex;flex-direction:column}
+.brand{display:flex;gap:10px;align-items:center;padding:4px 8px 20px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.brand svg{width:38px;height:38px}
+.brand b{display:block;color:var(--plum);font-size:15.5px}.brand small{color:var(--mute);font-size:12px}
+.nav a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;color:var(--mute);font-weight:600;cursor:pointer;margin-bottom:2px}
+.nav a svg{width:19px;height:19px;flex:0 0 19px}
+.nav a:hover{background:var(--bg);color:var(--plum)}
+.nav a.on{background:var(--lilac);color:var(--violet)}
+.side .foot{margin-top:auto;font-size:12px;color:var(--mute);padding:10px;border-top:1px solid var(--line)}
+.side .foot a{display:block;color:var(--violet);font-weight:700;margin-top:6px;cursor:pointer}
+.main{margin-left:240px;padding:26px 34px 60px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.top h2{font-size:24px;color:var(--plum)}
+.top p{color:var(--mute);font-size:13.5px}
+.tact{display:flex;gap:10px;align-items:center}
+.status{font-size:12.5px;color:var(--green);font-weight:700;display:flex;align-items:center;gap:6px}
+.status:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;padding:10px 16px;font-weight:700;cursor:pointer;background:var(--violet);color:#fff;font-size:14px}
+.btn:hover{background:#6d28d9}
+.btn.lt{background:#fff;color:var(--plum);border:1.5px solid var(--line)}
+.btn.lt:hover{border-color:var(--violet2)}
+.btn.red{background:#fff;color:var(--red);border:1.5px solid #fecaca}
+.btn.sm{padding:7px 12px;font-size:13px;border-radius:10px}
+.btn svg{width:16px;height:16px}
+/* cards */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi span{color:var(--mute);font-size:12.5px;font-weight:600}
+.kpi b{display:block;font-size:28px;color:var(--plum);margin-top:4px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:18px}
+.card h3{font-size:16px;color:var(--plum);margin-bottom:4px}
+.card .hint{color:var(--mute);font-size:13px;margin-bottom:16px}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.quick a{border:1.5px dashed var(--line);border-radius:14px;padding:16px;cursor:pointer;font-weight:700;color:var(--plum)}
+.quick a small{display:block;color:var(--mute);font-weight:500;font-size:12.5px}
+.quick a:hover{border-color:var(--violet2);background:var(--lilac)}
+/* list items */
+.item{background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:12px;overflow:hidden}
+.ihead{display:flex;align-items:center;gap:14px;padding:14px 18px;cursor:pointer}
+.ihead .ic{width:40px;height:40px;border-radius:12px;background:var(--lilac);color:var(--violet);display:grid;place-items:center;flex:0 0 40px}
+.ihead .ic svg{width:20px;height:20px}
+.ihead .tt{flex:1;min-width:0}
+.ihead .tt b{display:block;color:var(--plum);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ihead .tt small{color:var(--mute);font-size:12.5px}
+.ihead .price{font-weight:800;color:var(--violet);white-space:nowrap}
+.chev{width:18px;height:18px;color:var(--mute);transition:.2s}
+.item.open .chev{transform:rotate(180deg)}
+.ibody{display:none;padding:4px 18px 18px;border-top:1px solid var(--line)}
+.item.open .ibody{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.fld label{display:block;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:5px;letter-spacing:.3px}
+.fld input,.fld textarea,.fld select{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:10px 12px;background:#fff;outline:0;color:var(--ink)}
+.fld textarea{min-height:70px;resize:vertical}
+.fld input:focus,.fld textarea:focus,.fld select:focus{border-color:var(--violet)}
+.fld .ar{direction:rtl;font-family:var(--ar)}
+.iact{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.tog{position:relative;width:44px;height:25px;flex:0 0 44px}
+.tog input{opacity:0;width:0;height:0}
+.tog span{position:absolute;inset:0;background:#d9d3e6;border-radius:99px;transition:.2s;cursor:pointer}
+.tog span:after{content:'';position:absolute;left:3px;top:3px;width:19px;height:19px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.tog input:checked+span{background:var(--violet)}
+.tog input:checked+span:after{left:22px}
+.badge{font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:99px;background:#dcfce7;color:var(--green)}
+.badge.off{background:#f3f4f6;color:#6b7280}
+.addbtn{width:100%;border:1.5px dashed var(--violet2);background:#fff;color:var(--violet);border-radius:16px;padding:14px;font-weight:800;cursor:pointer}
+.addbtn:hover{background:var(--lilac)}
+/* photos */
+.ph-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ph{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ph .img{height:150px;background:#eee center/cover}
+.ph .pb{padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ph .pb b{font-size:13.5px;color:var(--plum)}
+.ph .pb small{display:block;color:var(--mute);font-size:12px}
+.ph label.btn{cursor:pointer}
+.ph input[type=file]{display:none}
+/* toast */
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--plum);color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;font-size:14px;transition:.3s;z-index:99;box-shadow:0 14px 30px -10px rgba(0,0,0,.4)}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.mtabs{display:none}
+@media(max-width:900px){
+ .side{display:none}.main{margin-left:0;padding:16px 14px 70px}
+ .mtabs{display:flex;gap:6px;overflow-x:auto;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;margin-bottom:10px}
+ .mtabs a{white-space:nowrap;padding:8px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:13px;color:var(--mute);cursor:pointer}
+ .mtabs a.on{background:var(--violet);color:#fff;border-color:var(--violet)}
+ .grid4{grid-template-columns:1fr 1fr}.quick,.ph-grid{grid-template-columns:1fr 1fr}.row2{grid-template-columns:1fr}
+ .top h2{font-size:20px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo admin panel by Muhammed Ansar. In this demo, changes are saved on this device only.</div>
+
+<div id="login">
+ <div class="lbox">
+  <svg viewBox="0 0 48 48"><path d="M24 43C12 34 5 27 5 18.5 5 12 10 7 16.2 7c3.4 0 6 1.6 7.8 4 1.8-2.4 4.4-4 7.8-4C38 7 43 12 43 18.5 43 27 36 34 24 43z" fill="#7c3aed"/><circle cx="17" cy="21" r="2.2" fill="#fff"/><circle cx="31" cy="21" r="2.2" fill="#fff"/><path d="M18.5 28c3.2 3 7.8 3 11 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+  <h1>Mama Laundry Admin</h1>
+  <p>Enter your PIN to manage the website.<br><b>Demo PIN: 1234</b></p>
+  <input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="····" autocomplete="off">
+  <div class="err" id="perr"></div>
+  <button class="btn" style="width:100%;justify-content:center;padding:13px" onclick="login()">Log in</button>
+ </div>
+</div>
+
+<div id="app">
+ <aside class="side">
+  <div class="brand"><svg viewBox="0 0 48 48"><path d="M24 43C12 34 5 27 5 18.5 5 12 10 7 16.2 7c3.4 0 6 1.6 7.8 4 1.8-2.4 4.4-4 7.8-4C38 7 43 12 43 18.5 43 27 36 34 24 43z" fill="#7c3aed"/><circle cx="17" cy="21" r="2.2" fill="#fff"/><circle cx="31" cy="21" r="2.2" fill="#fff"/><path d="M18.5 28c3.2 3 7.8 3 11 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><div><b>Mama Laundry</b><small>Website admin</small></div></div>
+  <nav class="nav" id="nav"></nav>
+  <div class="foot">Logged in as owner<a onclick="logout()">Log out</a></div>
+ </aside>
+ <main class="main">
+  <div class="mtabs" id="mtabs"></div>
+  <div class="top"><div><h2 id="ttl">Dashboard</h2><p id="tsub"></p></div><div class="tact"><span class="status" id="status">All changes saved</span><a class="btn lt" href="index.html" target="_blank">View website</a></div></div>
+  <div id="view"></div>
+ </main>
+</div>
+<div class="toast" id="toast">Saved</div>
+
+<script src="data.js"></script>
+<script>
+let D=mamaLoad();
+const I={dash:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',offer:'<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',svc:'<path d="M4 6h16M4 12h16M4 18h10"/>',items:'<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/>',photo:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/>',set:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',chev:'<path d="m6 9 6 6 6-6"/>',up:'<path d="m18 15-6-6-6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',trash:'<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/>'};
+const svg=(k,s='')=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ${s}>${I[k]||MAMA_ICONS[k]||''}</svg>`;
+const PAGES=[['dash','Dashboard','Overview of your website'],['offers','Offers','Promotions shown in "This week\'s offers"'],['services','Services & prices','Your services and starting prices'],['items','Order items','Items customers can pick in the pickup form'],['pickup','Pickup settings','Areas you cover, time slots and delivery'],['photos','Photos','Hero, gallery and section photos'],['info','Business info','Phone, WhatsApp, address and opening hours'],['settings','Settings','Backup, restore and reset']];
+const PI={pickup:'truck',dash:'dash',offers:'offer',services:'svc',items:'items',photos:'photo',info:'info',settings:'set'};
+let PAGE='dash';
+function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+/* auth (demo) */
+function login(){const v=document.getElementById('pin').value;if(v==='1234'){try{sessionStorage.setItem('mama_admin','1')}catch(e){}show()}else{document.getElementById('perr').textContent='Wrong PIN. Try 1234 for the demo.'}}
+document.getElementById('pin').addEventListener('keydown',e=>{if(e.key==='Enter')login()});
+function logout(){try{sessionStorage.removeItem('mama_admin')}catch(e){}location.reload()}
+function show(){document.getElementById('login').style.display='none';document.getElementById('app').style.display='block';go(location.hash.slice(1)||'dash')}
+/* save */
+let st;function save(msg){const ok=mamaSave(D);const s=document.getElementById('status');s.textContent=ok?'All changes saved':'Storage full: use smaller photos';s.style.color=ok?'':'var(--red)';toast(ok?(msg||'Saved'):'Could not save');}
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');clearTimeout(st);st=setTimeout(()=>e.classList.remove('show'),1600)}
+/* nav */
+function navHtml(){return PAGES.map(([k,t])=>`<a class="${k===PAGE?'on':''}" onclick="go('${k}')">${svg(PI[k])}${t}</a>`).join('')}
+function go(p){if(!PAGES.find(x=>x[0]===p))p='dash';PAGE=p;location.hash=p;const pg=PAGES.find(x=>x[0]===p);
+ document.getElementById('nav').innerHTML=navHtml();document.getElementById('mtabs').innerHTML=PAGES.map(([k,t])=>`<a class="${k===PAGE?'on':''}" onclick="go('${k}')">${t}</a>`).join('');
+ document.getElementById('ttl').textContent=pg[1];document.getElementById('tsub').textContent=pg[2];document.getElementById('view').innerHTML=VIEWS[p]();window.scrollTo(0,0)}
+/* field helpers */
+function fld(label,path,val,opts={}){const id='f'+Math.random().toString(36).slice(2,8);const cls=opts.ar?'ar':'';
+ if(opts.type==='textarea')return `<div class="fld"><label for="${id}">${label}</label><textarea id="${id}" class="${cls}" oninput="setv('${path}',this.value)">${esc(val)}</textarea></div>`;
+ if(opts.type==='select')return `<div class="fld"><label for="${id}">${label}</label><select id="${id}" onchange="setv('${path}',this.value);go(PAGE)">${opts.options.map(o=>`<option ${o===val?'selected':''}>${o}</option>`).join('')}</select></div>`;
+ return `<div class="fld"><label for="${id}">${label}</label><input id="${id}" class="${cls}" value="${esc(val)}" oninput="setv('${path}',this.value)"></div>`}
+let dt;function setv(path,v){const parts=path.split('.');let o=D;for(let i=0;i<parts.length-1;i++)o=o[parts[i]];o[parts[parts.length-1]]=v;clearTimeout(dt);document.getElementById('status').textContent='Saving…';dt=setTimeout(()=>save(),500)}
+function toggleOpen(el){el.closest('.item').classList.toggle('open')}
+function move(list,i,d){const a=D[list];const j=i+d;if(j<0||j>=a.length)return;[a[i],a[j]]=[a[j],a[i]];save('Order updated');go(PAGE)}
+function del(list,i){if(!confirm('Delete this item?'))return;D[list].splice(i,1);save('Deleted');go(PAGE)}
+function uid(p){return p+Date.now().toString(36)}
+/* views */
+const VIEWS={
+dash(){const act=D.offers.filter(o=>o.active).length;return `
+ <div class="grid4"><div class="kpi"><span>Active offers</span><b>${act}</b></div><div class="kpi"><span>Services</span><b>${D.services.length}</b></div><div class="kpi"><span>Order items</span><b>${D.items.length}</b></div><div class="kpi"><span>Google rating</span><b>${esc(D.business.rating)}</b></div></div>
+ <div class="card"><h3>Quick actions</h3><p class="hint">The most common updates, one tap away.</p>
+  <div class="quick"><a onclick="addOffer()">+ New offer<small>Add a promotion</small></a><a onclick="go('services')">Update prices<small>Change service prices</small></a><a onclick="go('photos')">Change photos<small>Hero and gallery</small></a><a onclick="go('info')">Opening hours<small>Edit hours and contact</small></a><a onclick="go('pickup')">Pickup areas<small>Areas and time slots</small></a><a href="index.html" target="_blank">View website<small>See your changes live</small></a></div></div>
+ <div class="card"><h3>Live offers</h3><p class="hint">These are showing on your website right now.</p>${D.offers.filter(o=>o.active).map(o=>`<div style="display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)"><b style="color:var(--plum)">${esc(o.title_en)}</b><span class="badge">Live</span></div>`).join('')||'<p class="hint">No active offers.</p>'}</div>`},
+offers(){return D.offers.map((o,i)=>`<div class="item"><div class="ihead" onclick="if(!event.target.closest('.tog'))toggleOpen(this)"><div class="ic">${svg('offer')}</div><div class="tt"><b>${esc(o.title_en)||'New offer'}</b><small>${esc(o.tag_en)} · Valid until ${esc(o.until)}</small></div><span class="badge ${o.active?'':'off'}">${o.active?'Live':'Hidden'}</span><label class="tog" title="Show on website"><input type="checkbox" ${o.active?'checked':''} onchange="D.offers[${i}].active=this.checked;save(this.checked?'Offer is live':'Offer hidden');go(PAGE)"><span></span></label>${svg('chev','class="chev"')}</div>
+ <div class="ibody"><div class="row2">${fld('Label (English)',`offers.${i}.tag_en`,o.tag_en)}${fld('Label (Arabic)',`offers.${i}.tag_ar`,o.tag_ar,{ar:1})}</div>
+ <div class="row2">${fld('Offer title (English)',`offers.${i}.title_en`,o.title_en)}${fld('Offer title (Arabic)',`offers.${i}.title_ar`,o.title_ar,{ar:1})}</div>
+ <div class="row2">${fld('Description (English)',`offers.${i}.desc_en`,o.desc_en,{type:'textarea'})}${fld('Description (Arabic)',`offers.${i}.desc_ar`,o.desc_ar,{type:'textarea',ar:1})}</div>
+ <div class="row2">${fld('Valid until',`offers.${i}.until`,o.until)}<div></div></div>
+ <div class="iact"><button class="btn lt sm" onclick="move('offers',${i},-1)">${svg('up')}Up</button><button class="btn lt sm" onclick="move('offers',${i},1)">${svg('down')}Down</button><button class="btn red sm" onclick="del('offers',${i})">${svg('trash')}Delete</button><button class="btn sm" onclick="save();go(PAGE)">Done</button></div></div></div>`).join('')+`<button class="addbtn" onclick="addOffer()">+ Add new offer</button>`},
+services(){return D.services.map((v,i)=>`<div class="item"><div class="ihead" onclick="toggleOpen(this)"><div class="ic">${svg(v.icon)}</div><div class="tt"><b>${esc(v.name_en)||'New service'}</b><small>${esc(v.desc_en)}</small></div><span class="price">${esc(v.price)}</span>${svg('chev','class="chev"')}</div>
+ <div class="ibody"><div class="row2">${fld('Service name (English)',`services.${i}.name_en`,v.name_en)}${fld('Service name (Arabic)',`services.${i}.name_ar`,v.name_ar,{ar:1})}</div>
+ <div class="row2">${fld('Description (English)',`services.${i}.desc_en`,v.desc_en,{type:'textarea'})}${fld('Description (Arabic)',`services.${i}.desc_ar`,v.desc_ar,{type:'textarea',ar:1})}</div>
+ <div class="row2">${fld('Starting price (e.g. OMR 1.500)',`services.${i}.price`,v.price)}${fld('Icon',`services.${i}.icon`,v.icon,{type:'select',options:Object.keys(MAMA_ICONS)})}</div>
+ <div class="iact"><button class="btn lt sm" onclick="move('services',${i},-1)">${svg('up')}Up</button><button class="btn lt sm" onclick="move('services',${i},1)">${svg('down')}Down</button><button class="btn red sm" onclick="del('services',${i})">${svg('trash')}Delete</button><button class="btn sm" onclick="save();go(PAGE)">Done</button></div></div></div>`).join('')+`<button class="addbtn" onclick="D.services.push({id:uid('s'),icon:'wash',name_en:'New service',name_ar:'خدمة جديدة',desc_en:'',desc_ar:'',price:'OMR __'});save('Service added');go(PAGE);document.querySelectorAll('.item').forEach((e,k,a)=>{if(k===a.length-1)e.classList.add('open')})">+ Add new service</button>`},
+items(){return D.items.map((v,i)=>`<div class="item"><div class="ihead" onclick="toggleOpen(this)"><div class="ic">${svg(v.icon)}</div><div class="tt"><b>${esc(v.name_en)||'New item'}</b><small>${esc(v.note_en)}</small></div>${svg('chev','class="chev"')}</div>
+ <div class="ibody"><div class="row2">${fld('Item name (English)',`items.${i}.name_en`,v.name_en)}${fld('Item name (Arabic)',`items.${i}.name_ar`,v.name_ar,{ar:1})}</div>
+ <div class="row2">${fld('Short note (English)',`items.${i}.note_en`,v.note_en)}${fld('Short note (Arabic)',`items.${i}.note_ar`,v.note_ar,{ar:1})}</div>
+ <div class="row2">${fld('Icon',`items.${i}.icon`,v.icon,{type:'select',options:Object.keys(MAMA_ICONS)})}<div></div></div>
+ <div class="iact"><button class="btn lt sm" onclick="move('items',${i},-1)">${svg('up')}Up</button><button class="btn lt sm" onclick="move('items',${i},1)">${svg('down')}Down</button><button class="btn red sm" onclick="del('items',${i})">${svg('trash')}Delete</button><button class="btn sm" onclick="save();go(PAGE)">Done</button></div></div></div>`).join('')+`<button class="addbtn" onclick="D.items.push({id:uid('i'),icon:'shirt',name_en:'New item',name_ar:'قطعة جديدة',note_en:'',note_ar:''});save('Item added');go(PAGE)">+ Add new item</button>`},
+pickup(){const P=D.pickup;const list=(key,label,ph)=>P[key].map((x,i)=>`<div class="row2" style="align-items:end">${fld(label+' (English)',`pickup.${key}.${i}.en`,x.en)}<div style="display:flex;gap:8px;align-items:end"><div style="flex:1">${fld(label+' (Arabic)',`pickup.${key}.${i}.ar`,x.ar,{ar:1})}</div><button class="btn red sm" style="height:43px" onclick="D.pickup.${key}.splice(${i},1);save('Removed');go(PAGE)">${svg('trash')}</button></div></div>`).join('')+`<button class="addbtn" style="margin-top:14px" onclick="D.pickup.${key}.push({en:'${ph}',ar:''});save('Added');go(PAGE)">+ Add ${label.toLowerCase()}</button>`;
+ return `<div class="card"><h3>Pickup areas</h3><p class="hint">Customers choose one of these. "Other area" is always shown at the end.</p>${list('areas','Area','New area')}</div>
+ <div class="card"><h3>Pickup time slots</h3><p class="hint">The times customers can choose for pickup.</p>${list('slots','Time slot','New time slot')}</div>
+ <div class="card"><h3>Delivery back</h3><p class="hint">Let customers choose between delivery to their door and collecting from the shop.</p><div style="display:flex;align-items:center;gap:12px"><label class="tog"><input type="checkbox" ${P.delivery?'checked':''} onchange="D.pickup.delivery=this.checked;save(this.checked?'Delivery option shown':'Delivery option hidden')"><span></span></label><b style="color:var(--plum)">Show "Deliver back to me" option</b></div></div>
+ <div class="card"><h3>Message under the button</h3><p class="hint">A short note customers see before sending.</p><div class="row2">${fld('Note (English)','pickup.note_en',P.note_en,{type:'textarea'})}${fld('Note (Arabic)','pickup.note_ar',P.note_ar,{type:'textarea',ar:1})}</div></div>`},
+photos(){const slots=[['hero','Main hero photo','Big photo at the top'],['heroSmall','Small hero photo','Round photo at the top'],['why1','"Why us" photo 1','Large photo'],['why2','"Why us" photo 2','Small photo']];
+ return `<div class="card"><h3>Section photos</h3><p class="hint">Tap "Change" to upload a photo from your phone. Large photos are resized automatically.</p><div class="ph-grid">${slots.map(([k,t,s])=>phCard(t,s,D.photos[k],`photos.${k}`)).join('')}</div></div>
+ <div class="card"><h3>Gallery</h3><p class="hint">Five photos shown in "From our shop".</p><div class="ph-grid">${D.photos.gallery.map((p,i)=>phCard('Gallery photo '+(i+1),'',p,`photos.gallery.${i}`)).join('')}</div></div>`},
+info(){const B=D.business;return `<div class="card"><h3>Contact</h3><p class="hint">Used for every WhatsApp and call button on your website.</p>
+ <div class="row2">${fld('Phone (shown on website)','business.phone',B.phone)}${fld('WhatsApp number (digits only, with 968)','business.whatsapp',B.whatsapp)}</div>
+ <div class="row2">${fld('Instagram username','business.instagram',B.instagram)}<div></div></div></div>
+ <div class="card"><h3>Address & hours</h3><p class="hint">Shown in the "Visit us" section.</p>
+ <div class="row2">${fld('Address (English)','business.address_en',B.address_en)}${fld('Address (Arabic)','business.address_ar',B.address_ar,{ar:1})}</div>
+ <div class="row2">${fld('Opening hours (English)','business.hours_en',B.hours_en,{type:'textarea'})}${fld('Opening hours (Arabic)','business.hours_ar',B.hours_ar,{type:'textarea',ar:1})}</div></div>
+ <div class="card"><h3>Google rating</h3><p class="hint">Update these when your Google rating changes.</p>
+ <div class="row2">${fld('Rating','business.rating',B.rating)}${fld('Number of reviews','business.reviews',B.reviews)}</div></div>`},
+settings(){return `<div class="card"><h3>Backup</h3><p class="hint">Download all your website content as a file, or restore it from a backup.</p><div class="iact" style="justify-content:flex-start"><button class="btn lt" onclick="exportData()">Download backup</button><label class="btn lt" style="cursor:pointer">Restore from backup<input type="file" accept="application/json" style="display:none" onchange="importData(this)"></label></div></div>
+ <div class="card"><h3>Reset</h3><p class="hint">Go back to the original content. This removes all your changes on this device.</p><button class="btn red" onclick="if(confirm('Reset all content to the original?')){D=JSON.parse(JSON.stringify(MAMA_DEFAULT));save('Reset done');go('dash')}">Reset to original</button></div>
+ <div class="card"><h3>About this demo</h3><p class="hint" style="margin:0">In this demo, changes are stored in this browser so you can try everything. In the final version, your changes are saved online and appear on your website for every customer.</p></div>`}
+};
+function phCard(t,s,src,path){const id='u'+Math.random().toString(36).slice(2,8);return `<div class="ph"><div class="img" style="background-image:url('${esc(src)}')"></div><div class="pb"><div><b>${t}</b><small>${s}</small></div><label class="btn lt sm" for="${id}">Change</label><input id="${id}" type="file" accept="image/*" onchange="upload(this,'${path}')"></div></div>`}
+function addOffer(){D.offers.unshift({id:uid('o'),active:true,tag_en:'New offer',tag_ar:'عرض جديد',title_en:'Your offer title',title_ar:'عنوان العرض',desc_en:'Describe the offer.',desc_ar:'وصف العرض.',until:'__ / __'});save('Offer added');go('offers');const f=document.querySelector('.item');if(f)f.classList.add('open')}
+function upload(inp,path){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const img=new Image();img.onload=()=>{const m=1280,sc=Math.min(1,m/img.width);const c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);setv(path,c.toDataURL('image/jpeg',.78));clearTimeout(dt);save('Photo updated');go(PAGE)};img.src=e.target.result};r.readAsDataURL(f)}
+function exportData(){const b=new Blob([JSON.stringify(D,null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='mama-laundry-website-backup.json';a.click()}
+function importData(inp){const f=inp.files[0];if(!f)return;f.text().then(t=>{try{const d=JSON.parse(t);if(!d.business||!d.offers)throw 0;D=d;save('Backup restored');go('dash')}catch(e){toast('That file is not a valid backup')}})}
+try{if(sessionStorage.getItem('mama_admin'))show()}catch(e){}
+</script>
+</body>
+</html>
